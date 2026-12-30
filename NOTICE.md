@@ -1,0 +1,5 @@
+# License scope
+
+Garrett Parr makes the original paper, figures, explanatory prose and data available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), to the extent applicable rights are held. The original software and associated software documentation are available under the MIT License. The full license texts are included. No rights are claimed over mathematical facts or other material in the public domain.
+
+The problem is due to Erich Friedman, [Math Magic, August 2011, question 2](https://erich-friedman.github.io/mathmagic/0811.html). The symmetry reduction and comparison range follow Jadyn Sopha, [Minimum square polyomino puzzles with odd solution counts through 101](https://hexagonmath.org/2612.01476v1), 12 December 2026, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The control lists transcribe the side and piece columns from Table 2 in ascending order of the odd targets, omitting witness masks. The new implementations and analyses extend the range. Existing third-party material retains its own terms. No endorsement is implied.
